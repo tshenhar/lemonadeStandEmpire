@@ -1,0 +1,61 @@
+{
+  "events": [
+    {
+      "id": "health_inspector_good",
+      "name": "Health Inspector Visit",
+      "description": "A health inspector stops by and gives you a passing grade!",
+      "reputationMod": 5,
+      "trafficMod": 0,
+      "supplyMod": 0
+    },
+    {
+      "id": "health_inspector_bad",
+      "name": "Health Inspector Warning",
+      "description": "A health inspector finds some issues with your setup.",
+      "reputationMod": -5,
+      "trafficMod": 0,
+      "supplyMod": 0
+    },
+    {
+      "id": "blog_review",
+      "name": "Local Blog Review",
+      "description": "A local food blogger writes about your stand!",
+      "reputationMod": 0,
+      "trafficMod": 0.5,
+      "supplyMod": 0
+    },
+    {
+      "id": "lemon_shortage",
+      "name": "Lemon Shortage!",
+      "description": "Supply chain issues doubled lemon prices today!",
+      "reputationMod": 0,
+      "trafficMod": 0,
+      "supplyMod": 0,
+      "costMod": 2
+    },
+    {
+      "id": "heat_wave",
+      "name": "Heat Wave!",
+      "description": "Scorching temperatures drive thirsty customers your way!",
+      "reputationMod": 0,
+      "trafficMod": 0.4,
+      "supplyMod": 0
+    },
+    {
+      "id": "street_festival",
+      "name": "Street Festival",
+      "description": "A nearby festival doubles foot traffic!",
+      "reputationMod": 0,
+      "trafficMod": 1.0,
+      "supplyMod": 0
+    },
+    {
+      "id": "broken_pitcher",
+      "name": "Broken Pitcher!",
+      "description": "Dropped a pitcher - lost some supplies.",
+      "reputationMod": 0,
+      "trafficMod": 0,
+      "supplyMod": -5
+    }
+  ]
+}

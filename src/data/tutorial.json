@@ -1,0 +1,22 @@
+{
+  "steps": [
+    {
+      "day": 1,
+      "phase": "morning",
+      "message": "Welcome to Lemonade Stand Empire! Today is your first day. Your recipe is set - just click 'Open for Business' to start!",
+      "highlight": "openButton"
+    },
+    {
+      "day": 2,
+      "phase": "morning",
+      "message": "Day 2! Try adjusting your recipe sliders and price. Watch how it affects your quality score and margins.",
+      "highlight": "recipePanel"
+    },
+    {
+      "day": 3,
+      "phase": "morning",
+      "message": "Check the weather forecast! Rainy days mean fewer customers. You've also unlocked Marketing - try a cardboard sign!",
+      "highlight": "marketingPanel"
+    }
+  ]
+}
